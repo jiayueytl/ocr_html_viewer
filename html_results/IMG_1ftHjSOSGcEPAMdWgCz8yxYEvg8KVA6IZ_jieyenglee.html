@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rapidKL Kiosk Screen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #2d0a0a;
+        }
+        .screen {
+            background-color: #f5f5f5;
+            background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+    <div class="screen w-[400px] h-[600px] rounded-lg shadow-2xl border-4 border-black relative overflow-hidden">
+        <!-- rapidKL Logo -->
+        <div class="absolute top-4 left-4">
+            <span class="text-[#e63946] font-bold text-4xl">rapid</span>
+            <span class="text-[#1d3557] font-bold text-4xl">KL</span>
+            <div class="text-xs text-gray-600 mt-1">08/01/2026 17:55</div>
+        </div>
+        
+        <!-- English Button -->
+        <div class="absolute top-16 left-4">
+            <button class="bg-green-500 text-white px-6 py-2 rounded-full font-medium">English</button>
+        </div>
+        
+        <!-- Warning Message -->
+        <div class="absolute top-4 right-4 w-[300px] h-[80px] border border-gray-400 p-2">
+            <div class="text-red-600 text-sm">
+                Anda hanya boleh membayar dengan menggunakan duit syiling, wang kertas
+                <br>atau Kad Rank
+            </div>
+            <div class="absolute top-2 right-2">
+                <i class="fas fa-exclamation-triangle text-yellow-500 text-2xl"></i>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="absolute top-32 left-4 w-[360px]">
+            <!-- Left Panel -->
+            <div class="border border-gray-400 p-3 mb-4">
+                <div class="text-gray-800 font-medium">BAYARAN TAMBANG TEPAT</div>
+                <div class="text-gray-800 font-medium">DIGALAKKAN</div>
+            </div>
+            
+            <!-- Right Panel -->
+            <div class="border border-gray-400 p-3">
+                <div class="flex justify-between mb-4">
+                    <div class="text-gray-800 font-medium">JENIS:</div>
+                    <div class="text-gray-800">Token Sehala</div>
+                </div>
+                <div class="flex justify-between mb-4">
+                    <div class="text-gray-800 font-medium">DESTINASI:</div>
+                    <div class="text-gray-800">Bandaraya</div>
+                </div>
+                <div class="flex justify-between mb-4">
+                    <div class="text-gray-800 font-medium">KUANTITI:</div>
+                    <div class="text-gray-800">1</div>
+                </div>
+                <div class="flex justify-between">
+                    <div class="text-gray-800 font-medium">JUMLAH:</div>
+                    <div class="text-gray-800">RM 1.80</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Payment Methods -->
+        <div class="absolute bottom-32 left-4 w-[360px]">
+            <div class="text-gray-800 text-center mb-2">Cara penerimaan pembayaran:</div>
+            <div class="flex justify-between items-center">
+                <!-- Coins -->
+                <div class="flex space-x-1">
+                    <img src="https://placehold.co/40x40/cccccc/333333?text=50" alt="50 sen coin" class="w-10 h-10">
+                    <img src="https://placehold.co/40x40/cccccc/333333?text=20" alt="20 sen coin" class="w-10 h-10">
+                    <img src="https://placehold.co/40x40/cccccc/333333?text=10" alt="10 sen coin" class="w-10 h-10">
+                    <img src="https://placehold.co/40x40/cccccc/333333?text=5" alt="5 sen coin" class="w-10 h-10">
+                    <img src="https://placehold.co/40x40/cccccc/333333?text=1" alt="1 sen coin" class="w-10 h-10">
+                </div>
+                
+                <!-- Banknotes -->
+                <div class="flex space-x-1">
+                    <img src="https://placehold.co/40x40/4a90e2/ffffff?text=1" alt="1 ringgit banknote" class="w-10 h-10">
+                    <img src="https://placehold.co/40x40/4a90e2/ffffff?text=5" alt="5 ringgit banknote" class="w-10 h-10">
+                    <div class="relative">
+                        <img src="https://placehold.co/40x40/ff6b9d/ffffff?text=10" alt="10 ringgit banknote" class="w-10 h-10">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-red-600 text-xl font-bold">X</div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="https://placehold.co/40x40/ff6b9d/ffffff?text=20" alt="20 ringgit banknote" class="w-10 h-10">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-red-600 text-xl font-bold">X</div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="https://placehold.co/40x40/ff6b9d/ffffff?text=50" alt="50 ringgit banknote" class="w-10 h-10">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-red-600 text-xl font-bold">X</div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="https://placehold.co/40x40/ff6b9d/ffffff?text=100" alt="100 ringgit banknote" class="w-10 h-10">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-red-600 text-xl font-bold">X</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cards -->
+                <div class="flex space-x-1">
+                    <div class="border border-gray-400 p-1">
+                        <div class="text-xs text-gray-600">DEBIT CARD</div>
+                    </div>
+                    <div class="border border-gray-400 p-1">
+                        <div class="text-xs text-gray-600">CREDIT CARD</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Cancel Button -->
+        <div class="absolute bottom-16 left-4">
+            <button class="bg-red-600 text-white px-8 py-3 rounded-full font-medium">Batal</button>
+        </div>
+        
+        <!-- Station Info -->
+        <div class="absolute bottom-4 right-4 text-xs text-gray-600">
+            STATION:KL Sentral redONE TVM:KLSTVM111 v.0.09.26
+        </div>
+    </div>
+</body>
+</html>

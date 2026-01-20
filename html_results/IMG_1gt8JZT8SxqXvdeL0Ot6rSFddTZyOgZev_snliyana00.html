@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directional Sign</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .custom-arrow-up {
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 30px solid white;
+            position: relative;
+        }
+        .custom-arrow-up::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: -15px;
+            width: 30px;
+            height: 4px;
+            background-color: white;
+        }
+        .custom-arrow-left {
+            width: 0;
+            height: 0;
+            border-top: 15px solid transparent;
+            border-bottom: 15px solid transparent;
+            border-right: 30px solid white;
+            position: relative;
+        }
+        .custom-arrow-left::after {
+            content: '';
+            position: absolute;
+            right: -10px;
+            top: -15px;
+            width: 4px;
+            height: 30px;
+            background-color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-blue-950 text-white p-4 border-4 border-gray-400 rounded-lg w-full max-w-md">
+        <div class="mb-4">
+            <div class="flex justify-between items-start">
+                <div>
+                    <div class="text-base font-medium uppercase">BILIK PEGAWAI PERUBATAN YANG MENJAGA (YM)</div>
+                    <div class="text-base font-medium uppercase">UNIT PENTADBIRAN</div>
+                    <div class="text-base font-medium uppercase">SURAU LELAKI</div>
+                    <div class="text-base font-medium uppercase">KAFETARIA ANGGOTA</div>
+                    <div class="text-base font-medium uppercase">TANDAS</div>
+                </div>
+                <div class="text-5xl">
+                    <div class="custom-arrow-up"></div>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white pt-4">
+            <div class="flex justify-between items-start">
+                <div>
+                    <div class="text-base font-medium uppercase">RUANG MENUNGGU 'A'</div>
+                    <div class="text-base font-medium uppercase">KOMPUTER IMBASAN KAD GILIRAN</div>
+                    <div class="text-base font-medium uppercase">BILIK 1 - 8</div>
+                    <div class="text-base font-medium uppercase">TELIFON AWAM <span class="inline-block w-6 h-6 bg-black text-white text-xs flex items-center justify-center border border-white">📞</span></div>
+                    <div class="text-base font-medium uppercase">STesen JURURAWAT A</div>
+                    <div class="text-base font-medium uppercase">PENGIMEJAN DIAGNOSTIK (X-RAY)</div>
+                    <div class="text-base font-medium uppercase">MAKMAL UTAMA</div>
+                    <div class="text-base font-medium uppercase">BILIK PENGAMBILAN DARAH (TEMUJANJI)</div>
+                    <div class="text-base font-medium uppercase">PROSEDUR 22</div>
+                </div>
+                <div class="text-5xl">
+                    <div class="custom-arrow-left"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

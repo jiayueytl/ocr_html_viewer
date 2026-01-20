@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McDonald's Kiosk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="flex justify-center items-center min-h-screen bg-gray-200">
+        <div class="w-full max-w-4xl bg-white rounded-lg shadow-lg overflow-hidden">
+            <div class="p-4">
+                <div class="flex">
+                    <!-- Left Sidebar -->
+                    <div class="w-64 bg-white border-r border-gray-200">
+                        <div class="p-4">
+                            <div class="flex justify-center mb-6">
+                                <div class="text-yellow-500 text-6xl">
+                                    <i class="fas fa-golden-macaron"></i>
+                                </div>
+                            </div>
+                            <nav class="space-y-2">
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 bg-gray-100 rounded-md">
+                                    <div class="w-8 h-8 bg-yellow-500 rounded-md flex items-center justify-center mr-3">
+                                        <i class="fas fa-home text-white text-sm"></i>
+                                    </div>
+                                    <span class="font-medium">Rumah</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Promosi" alt="Promotion icon" class="w-8 h-8 mr-3">
+                                    <span>Promosi</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Burger" alt="Burger icon" class="w-8 h-8 mr-3">
+                                    <span>Burger</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Chicken" alt="Chicken icon" class="w-8 h-8 mr-3">
+                                    <span>Ayam Goreng & Ayam Tenders</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Rice" alt="Rice icon" class="w-8 h-8 mr-3">
+                                    <span>Nasi & Bubur</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Nuggets" alt="Nuggets icon" class="w-8 h-8 mr-3">
+                                    <span>McNuggets</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Happy" alt="Happy Meal icon" class="w-8 h-8 mr-3">
+                                    <span>Happy Meals</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Savers" alt="Savers icon" class="w-8 h-8 mr-3">
+                                    <span>Hidangan McSavers</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Ala" alt="Ala Carte icon" class="w-8 h-8 mr-3">
+                                    <span>Ala Carte & Sampingan</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Drink" alt="Drink icon" class="w-8 h-8 mr-3">
+                                    <span>Pencuci Mulut</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Coffee" alt="Coffee icon" class="w-8 h-8 mr-3">
+                                    <span>McCafe & Minuman Lain</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Party" alt="Party icon" class="w-8 h-8 mr-3">
+                                    <span>Party Packs</span>
+                                </a>
+                                <a href="#" class="flex items-center px-4 py-3 text-gray-700 bg-yellow-100 border-l-4 border-yellow-500 rounded-md">
+                                    <img src="https://placehold.co/32x32/FFC107/FFFFFF?text=Sauce" alt="Sauce icon" class="w-8 h-8 mr-3">
+                                    <span>Sos</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                    
+                    <!-- Main Content -->
+                    <div class="flex-1 p-6">
+                        <h1 class="text-3xl font-bold text-gray-800 mb-6">Sos</h1>
+                        
+                        <div class="grid grid-cols-3 gap-4">
+                            <!-- Sos Cendawan -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4 relative">
+                                <div class="absolute top-2 left-2 bg-yellow-500 text-white text-xs px-2 py-1 rounded">BAHARU</div>
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/8B4513/FFFFFF?text=Sos+Cendawan" alt="Mushroom sauce in a small bowl" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Sos Cendawan</h3>
+                                <p class="text-gray-600 text-sm">RM2.36</p>
+                            </div>
+                            
+                            <!-- Sos Nacho Cheese -->
+                            <div class="bg-gray-100 border border-gray-200 rounded-lg p-4 relative">
+                                <div class="absolute top-2 left-2 text-gray-500 text-xs px-2 py-1 rounded">Habis Dijual</div>
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/FFD700/FFFFFF?text=Nacho+Cheese" alt="Nacho cheese sauce in a small bowl" class="rounded-lg opacity-50">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Sos Nacho Cheese</h3>
+                                <p class="text-gray-600 text-sm">RM1.89</p>
+                            </div>
+                            
+                            <!-- Sos Kari Jepun -->
+                            <div class="bg-gray-100 border border-gray-200 rounded-lg p-4 relative">
+                                <div class="absolute top-2 left-2 text-gray-500 text-xs px-2 py-1 rounded">Habis Dijual</div>
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/FFD700/FFFFFF?text=Kari+Jepun" alt="Japanese curry sauce in a small bowl" class="rounded-lg opacity-50">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Sos Kari Jepun</h3>
+                                <p class="text-gray-600 text-sm">RM1.42</p>
+                            </div>
+                            
+                            <!-- Sos Krim Masam & Bawang -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4 relative">
+                                <div class="absolute top-2 left-2 bg-orange-500 text-white text-xs px-2 py-1 rounded-full">NEW</div>
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/F5F5F5/000000?text=Sos+Krim" alt="Sour cream and onion sauce in a small bowl" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Sos Krim Masam & Bawang</h3>
+                                <p class="text-gray-600 text-sm">RM1.42</p>
+                            </div>
+                            
+                            <!-- McShaker Tom Yam -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4 relative">
+                                <div class="absolute top-2 left-2 bg-yellow-500 text-white text-xs px-2 py-1 rounded">BAHARU</div>
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/8B008B/FFFFFF?text=Tom+Yam" alt="Tom Yam shaker packet" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">McShaker Tom Yam</h3>
+                                <p class="text-gray-600 text-sm">RM0.94</p>
+                            </div>
+                            
+                            <!-- Kari Kentang -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4">
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/FF6347/FFFFFF?text=Kari+Kentang" alt="Potato curry sauce in a small bowl" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Kari Kentang</h3>
+                                <p class="text-gray-600 text-sm">RM0.94</p>
+                            </div>
+                            
+                            <!-- Sos BBQ -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4">
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/8B4513/FFFFFF?text=Sos+BBQ" alt="BBQ sauce in a small bowl" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Sos BBQ</h3>
+                                <p class="text-gray-600 text-sm">RM1.42</p>
+                            </div>
+                            
+                            <!-- Sos Masam Manis -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4">
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/CD853F/FFFFFF?text=Sos+Masam" alt="Sweet and sour sauce in a small bowl" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Sos Masam Manis</h3>
+                                <p class="text-gray-600 text-sm">RM1.42</p>
+                            </div>
+                            
+                            <!-- McChicken Sauce -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4">
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/F5F5F5/000000?text=McChicken" alt="McChicken sauce in a small bowl" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">McChicken Sauce</h3>
+                                <p class="text-gray-600 text-sm">RM0.94</p>
+                            </div>
+                            
+                            <!-- Sambal -->
+                            <div class="bg-white border border-gray-200 rounded-lg p-4">
+                                <div class="flex justify-center mb-3">
+                                    <img src="https://placehold.co/120x80/8B0000/FFFFFF?text=Sambal" alt="Red chili sambal in a small bowl" class="rounded-lg">
+                                </div>
+                                <h3 class="font-medium text-gray-800">Sambal</h3>
+                                <p class="text-gray-600 text-sm">RM0.94</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bottom Section -->
+                <div class="mt-8 border-t border-gray-200 pt-4">
+                    <div class="flex justify-between items-center mb-4">
+                        <div class="flex items-center">
+                            <div class="text-yellow-500 text-2xl mr-2">
+                                <i class="fas fa-golden-macaron"></i>
+                            </div>
+                            <div>
+                                <div class="text-red-500 text-sm">0</div>
+                                <div class="text-2xl font-bold">RM0.00</div>
+                            </div>
+                        </div>
+                        <button class="bg-yellow-400 text-white px-8 py-2 rounded-md font-medium">Teruskan</button>
+                    </div>
+                    
+                    <div class="flex justify-between">
+                        <div class="space-x-4">
+                            <button class="px-4 py-2 border border-gray-300 rounded-md text-gray-700">Mulakan Semula</button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-md text-gray-700 flex items-center">
+                                <i class="fas fa-undo mr-2"></i>
+                                Kebolsehan
+                            </button>
+                        </div>
+                        <div class="bg-yellow-400 text-white px-4 py-2 rounded-md">
+                            <div class="text-sm">Ada kod tawaran?</div>
+                            <div class="font-medium">Imbas atau sent...</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 text-xs text-gray-500">
+                        © 2020 McDonald's. Harga yang tertera di Kios Digital ini adalah tertakluk pada Cukai Perkhidmatan 6%. Produk yang ditunjukkan adalah untuk tujuan ilustrasi sahaja. Tertakluk pada terma dan syarat
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

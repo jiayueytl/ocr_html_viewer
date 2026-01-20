@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acrylic Plaque</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        .triangle {
+            width: 0;
+            height: 0;
+            border-left: 400px solid transparent;
+            border-right: 400px solid transparent;
+            border-bottom: 700px solid rgba(0, 0, 0, 0.8);
+            position: relative;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        .triangle::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+    </style>
+</head>
+<body class="bg-black flex items-center justify-center min-h-screen">
+    <div class="triangle relative">
+        <div class="absolute top-20 left-16">
+            <div class="w-48 h-48 relative">
+                <div class="absolute inset-0 bg-white">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <div class="relative w-40 h-40">
+                            <div class="absolute inset-0 bg-yellow-400 transform rotate-45"></div>
+                            <div class="absolute inset-0 bg-white flex flex-col items-center justify-center">
+                                <div class="text-blue-800 font-bold text-sm">BERTAQWA</div>
+                                <div class="text-blue-800 font-bold text-sm transform rotate-180">BERILMU</div>
+                                <div class="text-blue-800 font-bold text-sm absolute right-0">KIPSAS</div>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-24 h-24 bg-blue-800 rounded-full flex items-center justify-center">
+                                        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center">
+                                            <div class="w-16 h-16 bg-blue-800 rounded-full flex items-center justify-center">
+                                                <div class="w-12 h-12 bg-white rounded-full"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute top-40 left-64 text-white text-right">
+            <div class="text-lg font-medium mb-2">Dengan Ingatan Tulus Ikhlas</div>
+            <div class="text-lg font-medium mb-8">بِذْلِكَ نَفْعَلُهُمْ بِذْلِكَ</div>
+            <div class="text-lg font-medium mb-2">Kolej Islam Pahang Sultan Ahmad</div>
+            <div class="text-lg font-medium mb-2">Km 8, Jalan Gambang,</div>
+            <div class="text-lg font-medium mb-2">25150 Kuantan</div>
+            <div class="text-lg font-medium mb-2">Tel: 09-5365533, Fax: 09-5364421</div>
+            <div class="text-lg font-medium mb-2">Homepage: www.kipsas.edu.my</div>
+            <div class="text-lg font-medium">Email: kipnet@utm.net.my</div>
+        </div>
+    </div>
+</body>
+</html>

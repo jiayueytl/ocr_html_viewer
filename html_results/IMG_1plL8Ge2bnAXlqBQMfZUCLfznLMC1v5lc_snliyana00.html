@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SK Padang Tembak Notice Board</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .custom-blue {
+            background-color: #0066cc;
+        }
+        .custom-yellow {
+            color: #ffd700;
+        }
+        .custom-blue-dark {
+            background-color: #0052a3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mx-auto p-4">
+        <div class="custom-blue rounded-lg p-6 relative overflow-hidden">
+            <!-- Decorative swirls in the background -->
+            <div class="absolute top-0 left-0 w-full h-full opacity-20">
+                <svg class="absolute top-0 left-0 w-full h-full" viewBox="0 0 1440 320">
+                    <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,117.3C1248,117,1344,139,1392,149.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                </svg>
+            </div>
+            
+            <!-- Top emblems -->
+            <div class="flex justify-between items-center mb-4">
+                <div class="w-16 h-16">
+                    <img src="https://placehold.co/64x64/dc2626/ffffff?text=EM" alt="Red emblem with crest design" class="w-full h-full object-contain" />
+                </div>
+                <h1 class="text-5xl font-bold custom-yellow">SK PADANG TEMBAK</h1>
+                <div class="w-16 h-16">
+                    <img src="https://placehold.co/64x64/ec4899/ffffff?text=EM" alt="Pink emblem with crest design" class="w-full h-full object-contain" />
+                </div>
+            </div>
+            
+            <!-- 1&2 text -->
+            <div class="text-center text-6xl font-bold custom-yellow mb-4">1&2</div>
+            
+            <!-- Decorative line -->
+            <div class="flex justify-center items-center mb-6">
+                <div class="w-full h-1 bg-yellow-300"></div>
+                <div class="mx-2">
+                    <div class="w-4 h-4 bg-yellow-300 rounded-full"></div>
+                    <div class="w-4 h-4 bg-yellow-300 rounded-full mt-1"></div>
+                    <div class="w-4 h-4 bg-yellow-300 rounded-full mt-1"></div>
+                    <div class="w-4 h-4 bg-yellow-300 rounded-full mt-1"></div>
+                    <div class="w-4 h-4 bg-yellow-300 rounded-full mt-1"></div>
+                </div>
+                <div class="w-full h-1 bg-yellow-300"></div>
+            </div>
+            
+            <!-- Two main sections -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Left section - MAKKLUMAN -->
+                <div class="custom-blue-dark rounded-lg p-6 border-4 border-blue-500">
+                    <h2 class="text-4xl font-bold custom-yellow mb-4">MAKLUMAN</h2>
+                    <p class="text-white text-xl leading-relaxed">
+                        SEMUA PELAWAT DIKEHENDAKI<br>
+                        MELAPORKAN DIRI DI PONDOK<br>
+                        PENGAWAL TERLEBIH DAHULU.<br>
+                        SILA BERJUMPA DENGAN<br>
+                        GURU BESAR<br>
+                        UNTUK SEGALA URUSAN SEKOLAH<br>
+                        INI. KERJASAMA TUAN / PUAN<br>
+                        AMAT KAMI HARGAI
+                    </p>
+                </div>
+                
+                <!-- Right section - ETIKA BERPAKAIAN -->
+                <div class="custom-blue-dark rounded-lg p-6 border-4 border-blue-500">
+                    <h2 class="text-3xl font-bold custom-yellow mb-4">ETIKA BERPAKAIAN<br>KETIKA BERURUSAN</h2>
+                    
+                    <!-- Clothing illustrations -->
+                    <div class="flex justify-between items-center mb-4">
+                        <div class="text-center">
+                            <div class="mb-2">
+                                <img src="https://placehold.co/80x120/4a5568/ffffff?text=👨" alt="Man in suit illustration" class="w-20 h-32 object-contain" />
+                            </div>
+                            <div class="mb-2">
+                                <img src="https://placehold.co/80x120/f7fafc/000000?text=👩" alt="Woman in professional attire illustration" class="w-20 h-32 object-contain" />
+                            </div>
+                            <div class="mb-2">
+                                <img src="https://placehold.co/80x120/63b3ed/ffffff?text=👩" alt="Woman in blue dress illustration" class="w-20 h-32 object-contain" />
+                            </div>
+                            <div class="text-white font-bold mt-2">PAKAIAN KEMAS</div>
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center mx-auto mt-2">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="mb-2">
+                                <img src="https://placehold.co/80x120/ff6b6b/ffffff?text=👩" alt="Woman in casual attire illustration" class="w-20 h-32 object-contain" />
+                            </div>
+                            <div class="mb-2">
+                                <img src="https://placehold.co/80x120/ff6b6b/ffffff?text=👩" alt="Woman in revealing clothing illustration" class="w-20 h-32 object-contain" />
+                            </div>
+                            <div class="mb-2">
+                                <img src="https://placehold.co/80x120/ff6b6b/ffffff?text=👨" alt="Man in casual attire illustration" class="w-20 h-32 object-contain" />
+                            </div>
+                            <div class="text-white font-bold mt-2">PAKAIAN YANG TIDAK SESUAI</div>
+                            <div class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center mx-auto mt-2">
+                                <i class="fas fa-times text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="text-white text-xl text-center mt-4">PAKAILAH PAKAIAN YANG SOPAN</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

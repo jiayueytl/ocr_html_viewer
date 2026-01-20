@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Screen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .atm-screen {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            width: 90%;
+            max-width: 500px;
+            position: relative;
+            overflow: hidden;
+        }
+        .atm-screen::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></svg>');
+            opacity: 0.1;
+            pointer-events: none;
+        }
+        .glare {
+            position: absolute;
+            top: 10%;
+            right: 10%;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(ellipse at center, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%);
+            transform: rotate(-15deg);
+            pointer-events: none;
+        }
+        .text-content {
+            color: white;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            text-align: left;
+            position: relative;
+            z-index: 10;
+        }
+        .batal-button {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+    <div class="atm-screen">
+        <div class="glare"></div>
+        <div class="text-content">
+            <p>PERNAHKAH ANDA TERIMA</p>
+            <p>PANGGILAN BERTANYAKAN MAKLUMAT</p>
+            <p>PERBANKAN ANDA?</p>
+            <br>
+            <p>JANGAN MENDEDAHKAN NOMBOR</p>
+            <p>KAD DEBIT & PIN.</p>
+            <br>
+            <p>LINDUNGI MAKLUMAT PERBANKAN</p>
+            <p>ANDA, JANGAN JADI MANGSA</p>
+            <p>PENIPUAN.</p>
+            <br>
+            <p>HUBUNGI BANK DENGAN &nbsp;&nbsp;&nbsp;&nbsp; TERUSKAN</p>
+            <p>SEGERA UNTUK BANTUAN.</p>
+        </div>
+        <div class="batal-button">BATAL</div>
+    </div>
+</body>
+</html>

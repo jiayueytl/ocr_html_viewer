@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Label</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex justify-center items-center min-h-screen bg-gray-100">
+        <div class="relative w-[300px] h-[400px] rounded-lg overflow-hidden">
+            <!-- Main label background -->
+            <div class="absolute inset-0 bg-red-600 rounded-lg">
+                <!-- Gold top border -->
+                <div class="absolute top-0 left-0 right-0 h-12 bg-yellow-500">
+                    <div class="text-black text-2xl font-bold px-4 pt-2">BES MINUMAN BERPERISA</div>
+                </div>
+                
+                <!-- Product name -->
+                <div class="absolute top-20 left-4 text-yellow-400 text-6xl font-bold">ANGGUR</div>
+                
+                <!-- Date and code -->
+                <div class="absolute top-36 left-8 text-black text-xl">A2</div>
+                <div class="absolute top-44 left-8 text-black text-xl">19/05/27</div>
+                
+                <!-- Nutrition information panel -->
+                <div class="absolute top-20 right-4 w-64 h-64 bg-yellow-200 p-3 rounded">
+                    <div class="text-black font-bold text-lg mb-2">Maklumat Pemakanan / Nutrition Information</div>
+                    <div class="text-black text-sm mb-1">Saiz Hidangan / Serving Size: 100g</div>
+                    <div class="text-black text-sm mb-2">Jumlah / Amount</div>
+                    
+                    <div class="flex justify-between text-sm mb-1">
+                        <div class="text-black">ENERGY / TENAGA</div>
+                        <div class="text-black">17 Kcal (71kJ)</div>
+                    </div>
+                    <div class="flex justify-between text-sm mb-1">
+                        <div class="text-black">FAT / LEMAK</div>
+                        <div class="text-black">0g</div>
+                    </div>
+                    <div class="flex justify-between text-sm mb-1">
+                        <div class="text-black">SODIUM / NATRIUM as Na</div>
+                        <div class="text-black">39.4mg</div>
+                    </div>
+                    <div class="flex justify-between text-sm mb-1">
+                        <div class="text-black">CARBOHYDRATE / KARBOHIDRAT</div>
+                        <div class="text-black">3.8g</div>
+                    </div>
+                    <div class="flex justify-between text-sm mb-1">
+                        <div class="text-black">TOTAL SUGARS / JUMLAH GULA</div>
+                        <div class="text-black">0g</div>
+                    </div>
+                    <div class="flex justify-between text-sm mb-1">
+                        <div class="text-black">PROTEIN / PROTEIN</div>
+                        <div class="text-black">0.4g</div>
+                    </div>
+                </div>
+                
+                <!-- Bottom text -->
+                <div class="absolute bottom-4 left-4 text-black text-sm">Bak Sebelum</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

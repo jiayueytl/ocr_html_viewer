@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brahim's Nasi Briyani Ayam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/react@18.0.0/umd/react.development.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/react-dom@18.0.0/umd/react-dom.development.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@babel/standalone/babel.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const App = () => {
+            return (
+                <div className="bg-[#6b2d35] p-4 w-full max-w-4xl mx-auto">
+                    <div className="flex flex-col">
+                        {/* Logo and Product Name */}
+                        <div className="flex items-start mb-4">
+                            <div className="text-yellow-400 text-5xl font-bold mr-2">Brahim's</div>
+                            <div className="text-white">
+                                <div className="text-xl font-bold">Nasi Briyani Ayam</div>
+                                <div className="text-sm">Briyani Chicken Rice</div>
+                            </div>
+                        </div>
+
+                        {/* Main Content Area */}
+                        <div className="flex flex-col md:flex-row gap-4">
+                            {/* Left Column - Ingredients */}
+                            <div className="bg-[#e8d5d5] p-4 rounded-md flex-1">
+                                <div className="text-sm font-bold mb-2">Ingredients</div>
+                                <div className="text-xs leading-tight">
+                                    Basmati Rice, Water, Boneless Chicken (13%), Palm Olein, Chicken Stock, Onion, Garlic, Spices (1%) (Cumin, Nutmeg, Turmeric, Cardamom) And Ginger.
+                                </div>
+                                <div className="text-sm font-bold mt-4 mb-2">Ramuan</div>
+                                <div className="text-xs leading-tight">
+                                    Beras Basmati, Air, Ayam Tanpa Tulang (13%), Minyak Kelapa Sawit, Stok Ayam, Bawang, Bawang Putih, Rempah Ratus (1%) (Intan Putih, Buhu Pala, Kunyit, Buah Pelaga) Dan Halia.
+                                </div>
+                            </div>
+
+                            {/* Middle Column - Nutrition Facts */}
+                            <div className="bg-[#e8d5d5] p-4 rounded-md flex-1">
+                                <div className="text-sm font-bold mb-2">Nutrition Facts / Maklumat Pemakanan</div>
+                                <div className="text-xs">
+                                    <div className="mb-2">Serving Size / Saiz Hidangan : 125 gram</div>
+                                    <div className="mb-2">Servings Per Pack / Jumlah Hidangan : 2</div>
+                                    <div className="mb-2">Average Composition / Purata Komposisi</div>
+                                    <div className="grid grid-cols-2 gap-2 text-xs">
+                                        <div>Per / Per Serving / Setiap Hidangan 125g</div>
+                                        <div>Per / Setiap 100g</div>
+                                        <div>Energy / Tenaga</div>
+                                        <div>941 kJ<br/>223 kcal</div>
+                                        <div>753 kJ<br/>178 kcal</div>
+                                        <div>Carbohydrate / Karbohidrat</div>
+                                        <div>39.9 g<br/>0.0 g</div>
+                                        <div>31.9 g<br/>0.0 g</div>
+                                        <div>Total Sugars / Jumlah Gula</div>
+                                        <div>4.9 g</div>
+                                        <div>3.9 g</div>
+                                        <div>Fat / Lemak</div>
+                                        <div>4.9 g</div>
+                                        <div>3.9 g</div>
+                                        <div>Protein/Protein</div>
+                                        <div>6.6 g</div>
+                                        <div>5.30 mg</div>
+                                        <div>Sodium/Natrium</div>
+                                        <div>663 mg</div>
+                                    </div>
+                                </div>
+                                
+                                <div className="mt-4 text-xs">
+                                    <div className="font-bold mb-1">Untuk ketuhar gelombang mikro</div>
+                                    <div>1 Rendamkan kantung untuk melembutkan nasi.</div>
+                                    <div>2 Potong / gunting 2 cm untuk bukaan.</div>
+                                    <div>3 Panaskan selama 2 minit pada kuasa tinggi (700W).</div>
+                                    <div>4 Buang kantung dan hidangkan.</div>
+                                    <div>Ketuhar gelombang mikro berbeza. Ubah jangkamasa memanas mengikut kesesuaian.</div>
+                                    <div>HATI-HATI SEMASA MENGENDALIKAN DAN MEMBUKA KANTUNG YANG PANAS.</div>
+                                    
+                                    <div className="font-bold mt-4 mb-1">Untuk memanaskan di dalam air mendidih</div>
+                                    <div>1 Rendamkan kantung untuk melembutkan nasi.</div>
+                                    <div>2 Masukkan kantung yang belum dibuka ke dalam air mendidih selama 8-10 minit.</div>
+                                    <div>3 Keluarkan dari air mendidih, potong / gunting kantung dan tuang ke dalam pinggan.</div>
+                                    
+                                    <div className="font-bold mt-4 mb-1">To microwave</div>
+                                    <div>1 Squeeze the pouch to separate the rice.</div>
+                                    <div>2 Tear a 2 cm opening to vent.</div>
+                                    <div>3 Heat on full power (700W) for 2 minutes.</div>
+                                    <div>4 Tear open and serve.</div>
+                                    <div>Microwave ovens vary. For different powered models, adjust heating time according to manufacturer's instruction.</div>
+                                    <div>CARE SHOULD BE TAKEN WHEN HANDLING & OPENING THE HEATED POUCH.</div>
+                                    
+                                    <div className="font-bold mt-4 mb-1">Heating in boiling water</div>
+                                    <div>1 Squeeze pouch to break up rice clumps.</div>
+                                    <div>2 Place unopened pouch in boiling water for 8-10 minutes.</div>
+                                    <div>3 Remove the pack from boiling water, cut open the pouch and transfer to serving dish.</div>
+                                </div>
+                            </div>
+
+                            {/* Right Column - Barcode and Storage */}
+                            <div className="flex flex-col gap-4">
+                                <div className="bg-white p-2 rounded-md text-center">
+                                    <div className="text-xs font-bold">BAIK SEBELUM</div>
+                                    <div className="text-lg font-bold">31.12.2025</div>
+                                </div>
+                                
+                                <div className="bg-white p-2 rounded-md">
+                                    <div className="text-center">
+                                        <img src="https://placehold.co/150x50/ffffff/000000?text=Barcode" alt="Product barcode with numbers 9 556022 230112" className="w-full" />
+                                    </div>
+                                </div>
+                                
+                                <div className="bg-[#e8d5d5] p-4 rounded-md text-xs">
+                                    <div className="mb-2">Once Opened Keep Refrigerated / Use within 3 days.</div>
+                                    <div className="mb-2">Simpan di dalam peti sejuk selepas dibuka / Gunakan di dalam tempoh 3 hari.</div>
+                                    <div className="mb-2">Dikeluarkan oleh / Manufactured by:</div>
+                                    <div className="mb-2">Dewina Food Industries Sdn Bhd,</div>
+                                    <div className="mb-2">Lot 9 & 11, Jalan P9B, Kawasan Industri Bandar Baru Bangi,</div>
+                                    <div className="mb-2">43650 Bandar Baru Bangi, Selangor, Malaysia.</div>
+                                    <div className="mb-2">Tel: 03-8925 6512/13 Fax: 03-8925 2953</div>
+                                    <div className="mb-2">Website: www.brahimsfood.com</div>
+                                    <div className="flex justify-center gap-2 mt-2">
+                                        <img src="https://placehold.co/30x30/ffffff/ff0000?text=HACCP" alt="HACCP certification logo" className="w-8 h-8" />
+                                        <img src="https://placehold.co/30x30/ffffff/0000ff?text=ISO" alt="ISO certification logo" className="w-8 h-8" />
+                                    </div>
+                                    <div className="mt-2 text-center">No. VHM 19</div>
+                                    <div className="mt-2">Do not consume if pouch is bloated or leaking / Jangan makan sekiranya kantung didapati kembung atau bocor.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Food Image */}
+                        <div className="mt-4">
+                            <img src="https://placehold.co/400x150/f4e4bc/8b4513?text=Briyani+Chicken+Rice" alt="A plate of briyani chicken rice with pieces of chicken and raisins on top of yellow rice" className="rounded-md" />
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+
+        ReactDOM.render(<App />, document.getElementById('root'));
+    </script>
+</body>
+</html>

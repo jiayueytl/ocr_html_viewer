@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body class="bg-white p-4">
+    <div class="max-w-md mx-auto">
+        <h1 class="text-2xl font-bold text-center mb-4">INVOICE</h1>
+        
+        <div class="mb-4">
+            <div class="flex justify-between mb-2">
+                <span class="font-bold">Doc No :</span>
+                <span>RC00083232</span>
+            </div>
+            <div class="flex justify-between mb-2">
+                <span class="font-bold">Date & Time :</span>
+                <span></span>
+            </div>
+            <div class="flex justify-between mb-2">
+                <span class="font-bold">Cashier:</span>
+                <span>AMIN</span>
+            </div>
+            <div class="flex justify-between mb-2">
+                <span class="font-bold"></span>
+                <span>12/22/2025 3:33:35 PM</span>
+            </div>
+            <div class="flex justify-between mb-4">
+                <span class="font-bold">Ref:</span>
+                <span></span>
+            </div>
+        </div>
+        
+        <table class="w-full border-collapse mb-4">
+            <thead>
+                <tr class="border-b">
+                    <th class="text-left py-2">Item Name</th>
+                    <th class="text-center py-2">Qty</th>
+                    <th class="text-right py-2">Price</th>
+                    <th class="text-right py-2">Amt(RM)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="border-b">
+                    <td class="py-1">NASI PUTIH BERAS WANGI</td>
+                    <td class="text-center">9</td>
+                    <td class="text-right">2.50</td>
+                    <td class="text-right">22.50</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">ASAM PEDAS JENAHAK</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">18.00</td>
+                    <td class="text-right">18.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">ASAM PEDAS PARI</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">15.00</td>
+                    <td class="text-right">15.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">ASAM PEDAS TENGGIRI</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">18.00</td>
+                    <td class="text-right">18.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">AYAM BLACK PAPER</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">6.00</td>
+                    <td class="text-right">6.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">PARI BAKAR</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">20.00</td>
+                    <td class="text-right">20.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">PARI BAKAR</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">18.00</td>
+                    <td class="text-right">18.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">SAYUR</td>
+                    <td class="text-center">2</td>
+                    <td class="text-right">6.00</td>
+                    <td class="text-right">12.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">AYAM BAKAR MADU</td>
+                    <td class="text-center">2</td>
+                    <td class="text-right">12.00</td>
+                    <td class="text-right">24.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">SAMBALELACAN</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">3.00</td>
+                    <td class="text-right">3.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">AIS KOSONG 12 OZZ</td>
+                    <td class="text-center">7</td>
+                    <td class="text-right">0.30</td>
+                    <td class="text-right">2.10</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">KERANG SAMBAL</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">15.00</td>
+                    <td class="text-right">15.00</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="py-1">SOTONG GORENG KUNYIT</td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">30.00</td>
+                    <td class="text-right">30.00</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="border-t pt-2">
+            <div class="flex justify-between mb-1">
+                <span class="font-bold">Total Sales : RM</span>
+                <span>203.60</span>
+            </div>
+            <div class="flex justify-between mb-1">
+                <span class="font-bold"></span>
+                <span>RM .00</span>
+            </div>
+            <div class="flex justify-between mb-1">
+                <span class="font-bold">Rounding Adj : RM</span>
+                <span>0.00</span>
+            </div>
+            <div class="flex justify-between mb-1">
+                <span class="font-bold">Total Sales : RM</span>
+                <span>203.60</span>
+            </div>
+            <div class="flex justify-between mb-1">
+                <span class="font-bold">Payment : RM</span>
+                <span>203.60</span>
+            </div>
+            <div class="flex justify-between">
+                <span class="font-bold">Change Due : RM</span>
+                <span>0.00</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

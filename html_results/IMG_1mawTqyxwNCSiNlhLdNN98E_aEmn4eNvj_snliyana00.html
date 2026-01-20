@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor Plan - Tingkat 6</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex justify-center items-center min-h-screen bg-gray-100 p-4">
+        <div class="bg-white border-4 border-red-700 rounded-lg p-6 w-full max-w-4xl">
+            <h1 class="text-center text-xl font-bold mb-4">TINGKAT 6</h1>
+            
+            <div class="relative">
+                <!-- Floor Plan -->
+                <div class="border border-gray-300 p-2 mb-4">
+                    <div class="relative">
+                        <!-- Top corridor -->
+                        <div class="h-8 bg-gray-200 flex items-center justify-center text-xs">
+                            KORIDOR
+                        </div>
+                        
+                        <!-- Main floor plan -->
+                        <div class="relative bg-white p-2">
+                            <!-- Left section -->
+                            <div class="absolute left-4 top-4 w-24 h-24 bg-yellow-400 border border-gray-800">
+                                <div class="text-xs text-center mt-1">LFS</div>
+                                <div class="text-xs text-center">LFS</div>
+                                <div class="absolute left-1 top-1/2 transform -translate-y-1/2">
+                                    <i class="fas fa-arrow-left text-red-600"></i>
+                                </div>
+                                <div class="absolute right-1 top-1/2 transform -translate-y-1/2">
+                                    <i class="fas fa-arrow-down text-red-600"></i>
+                                </div>
+                                <div class="absolute bottom-1 left-1/2 transform -translate-x-1/2">
+                                    <i class="fas fa-person-walking text-black"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- Middle corridor -->
+                            <div class="absolute left-32 top-4 right-32 h-16 bg-yellow-400 border border-gray-800">
+                                <div class="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                                    <i class="fas fa-fire-extinguisher text-red-600"></i>
+                                </div>
+                                <div class="absolute left-4 top-1/2 transform -translate-y-1/2">
+                                    <i class="fas fa-arrow-right text-red-600"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- Right section -->
+                            <div class="absolute right-4 top-4 w-24 h-24 bg-yellow-400 border border-gray-800">
+                                <div class="text-xs text-center mt-1">LFS</div>
+                                <div class="text-xs text-center">LFS</div>
+                                <div class="absolute right-1 top-1/2 transform -translate-y-1/2">
+                                    <i class="fas fa-arrow-down text-red-600"></i>
+                                </div>
+                                <div class="absolute left-1 top-1/2 transform -translate-y-1/2">
+                                    <i class="fas fa-arrow-right text-red-600"></i>
+                                </div>
+                                <div class="absolute bottom-1 left-1/2 transform -translate-x-1/2">
+                                    <i class="fas fa-person-walking text-black"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- You are here marker -->
+                            <div class="absolute right-16 top-8">
+                                <div class="bg-red-700 text-white px-2 py-1 rounded-full text-xs">
+                                    Anda<br>Di Sini
+                                </div>
+                                <div class="w-1 h-8 bg-red-700 absolute -top-8 left-1/2 transform -translate-x-1/2"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Bottom corridor -->
+                        <div class="h-8 bg-gray-200 flex items-center justify-center text-xs mt-2">
+                            KORIDOR
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Legend -->
+                <div class="text-sm">
+                    <div class="mb-2 text-red-700 font-medium">JANGAN GUNAKAN LIF JIKA BERLAKU KEBARAKAN</div>
+                    
+                    <div class="grid grid-cols-4 gap-4 mt-4">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-red-700 rounded-full flex items-center justify-center text-white text-xs mr-2">
+                                <i class="fas fa-exclamation"></i>
+                            </div>
+                            <span>Pili Bomba</span>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 border border-red-700 flex items-center justify-center mr-2">
+                                <i class="fas fa-phone text-red-700"></i>
+                            </div>
+                            <span>Telefon Bomba</span>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-2">
+                                <i class="fas fa-arrow-right text-red-600"></i>
+                            </div>
+                            <span>Laluan Kecemasan</span>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-2">
+                                <i class="fas fa-door-open text-red-600"></i>
+                            </div>
+                            <span>Pintu Rintangan Api</span>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-6 h-10 flex items-center justify-center mr-2">
+                                <i class="fas fa-fire-extinguisher text-red-600"></i>
+                            </div>
+                            <span>Pemadam Api</span>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-gray-800 flex items-center justify-center mr-2">
+                            </div>
+                            <span>Break-glass</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

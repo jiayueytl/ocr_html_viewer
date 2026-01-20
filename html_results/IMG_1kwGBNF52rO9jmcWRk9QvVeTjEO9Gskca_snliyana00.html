@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mee Sanggul Packaging</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .yellow-pattern {
+            background-color: #fff9c4;
+            background-image: radial-gradient(#ffd54f 2px, transparent 2px);
+            background-size: 20px 20px;
+        }
+        .cursive-font {
+            font-family: 'Dancing Script', cursive;
+        }
+        .product-title {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="flex justify-center items-center min-h-screen p-4">
+        <div class="relative w-full max-w-md">
+            <!-- Plastic wrapper -->
+            <div class="absolute inset-0 bg-transparent border-2 border-gray-300 rounded-lg opacity-30"></div>
+            
+            <!-- Main packaging -->
+            <div class="relative bg-yellow-pattern rounded-lg overflow-hidden shadow-lg">
+                <!-- Top section with logos -->
+                <div class="relative h-64 bg-cover bg-center" style="background-image: url('https://placehold.co/400x300/ff9800/ffffff?text=Food+Image')">
+                    <!-- Cik Yang logo -->
+                    <div class="absolute top-4 left-4 bg-green-600 text-white p-2 rounded-lg">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-700 rounded-full flex items-center justify-center mr-2">
+                                <img src="https://placehold.co/40x40/4caf50/ffffff?text=CY" alt="Cik Yang logo - green circular icon with person illustration" class="w-10 h-10">
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold">CIK YANG</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- MHD logo -->
+                    <div class="absolute top-4 right-4">
+                        <div class="bg-red-600 text-white p-2 rounded-lg">
+                            <div class="text-2xl font-bold">MHD</div>
+                            <div class="text-sm">SINCE 1949</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product name -->
+                    <div class="absolute bottom-8 left-0 right-0 text-center">
+                        <h1 class="product-title text-5xl text-blue-800">Mee Sanggul</h1>
+                    </div>
+                </div>
+                
+                <!-- Middle section with Instant Non Fried Noodles -->
+                <div class="px-4 py-2 border-t-2 border-b-2 border-green-600">
+                    <div class="text-red-600 cursive-font text-2xl">Instant Non Fried Noodles</div>
+                </div>
+                
+                <!-- Certifications and info -->
+                <div class="p-4">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <!-- Halal logo -->
+                        <div class="bg-white p-2 rounded border">
+                            <img src="https://placehold.co/60x60/ffffff/000000?text=H" alt="Halal certification logo" class="w-12 h-12">
+                            <div class="text-xs text-center mt-1">MS1500 : 2009<br>1001-01/2018</div>
+                        </div>
+                        
+                        <!-- Made in Malaysia -->
+                        <div class="bg-white p-2 rounded border">
+                            <img src="https://placehold.co/60x60/ffffff/000000?text=M" alt="Malaysia flag logo" class="w-12 h-12">
+                            <div class="text-xs text-center mt-1">BUATAN MALAYSIA<br>MADE IN MALAYSIA</div>
+                        </div>
+                        
+                        <!-- MeSTI logo -->
+                        <div class="bg-white p-2 rounded border">
+                            <img src="https://placehold.co/60x60/ffffff/000000?text=MS" alt="MeSTI certification logo" class="w-12 h-12">
+                        </div>
+                        
+                        <!-- Homemade logo -->
+                        <div class="bg-white p-2 rounded border">
+                            <img src="https://placehold.co/60x60/ffffff/000000?text=H" alt="Homemade certification logo" class="w-12 h-12">
+                        </div>
+                    </div>
+                    
+                    <!-- Use before date -->
+                    <div class="mb-4">
+                        <div class="font-bold">Guna Sebelum:</div>
+                        <div class="bg-white border-2 border-gray-300 rounded px-4 py-2 inline-block">
+                            <span class="text-blue-600 text-xl font-bold">1 FEB 2027</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Ingredients -->
+                    <div class="mb-4">
+                        <div class="font-bold">Bahan Ramuan:</div>
+                        <div class="text-sm">Tepung Gandum, Garam<br>dan Pewarna Yang Dibenarkan.</div>
+                    </div>
+                    
+                    <!-- Nutritional info -->
+                    <div class="mb-4">
+                        <div class="font-bold">Maklumat Pemakanan:</div>
+                        <table class="w-full text-sm border-collapse">
+                            <thead>
+                                <tr class="bg-gray-200">
+                                    <th class="border p-1 text-left">Kandungan</th>
+                                    <th class="border p-1 text-right">Kuantiti /100g</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="border p-1">Tenaga</td>
+                                    <td class="border p-1 text-right">349.0 kcal</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-1">Protein</td>
+                                    <td class="border p-1 text-right">10.4%</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-1">Karbohidrat</td>
+                                    <td class="border p-1 text-right">75.5%</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-1">Lemak</td>
+                                    <td class="border p-1 text-right">0.6%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Weight -->
+                    <div class="text-right mb-4">
+                        <div class="font-bold">Berat Bersih: 200g</div>
+                    </div>
+                    
+                    <!-- Company info -->
+                    <div class="mb-4">
+                        <div class="font-bold">Dikilangi Oleh:</div>
+                        <div class="flex items-center">
+                            <div class="bg-green-600 text-white px-2 py-1 rounded mr-2 text-xs">EKA</div>
+                            <div class="text-sm">FOODSTUFF SDN. BHD.(979989-X)</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <div class="font-bold">Diedarkan Oleh:</div>
+                        <div class="text-sm">KEPALA BATAS BIHUN SDN BHD<br>(672656-M)</div>
+                    </div>
+                    
+                    <div class="text-xs mb-4">
+                        <div>Lot 1239, Jalan Lahar Kepar,</div>
+                        <div>13200 Kepala Batas, Seberang Perai Utara.</div>
+                        <div>Tel: 6(04) - 575 7196  Fax: 6(04) - 5752033</div>
+                        <div>HP: 019 - 418 9928</div>
+                        <div>Email: kb_bihun@yahoo.com.my</div>
+                        <div>Website: www.biho.com.my</div>
+                    </div>
+                    
+                    <!-- Barcode -->
+                    <div class="flex justify-center">
+                        <img src="https://placehold.co/200x60/ffffff/000000?text=Barcode" alt="Product barcode with numbers 9 555607 200564" class="w-48 h-20">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

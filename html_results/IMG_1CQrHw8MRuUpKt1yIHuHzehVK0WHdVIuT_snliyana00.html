@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor Directory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        body {
+            background-color: #8B7355;
+            background-image: linear-gradient(45deg, #8B7355 25%, #9B8265 25%, #9B8265 50%, #8B7355 50%, #8B7355 75%, #9B8265 75%, #9B8265 100%);
+            background-size: 20px 20px;
+            font-family: Arial, sans-serif;
+        }
+        .metallic {
+            background: linear-gradient(135deg, #c0a090 0%, #a09080 50%, #807060 100%);
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.3);
+        }
+        .floor-plan-3 {
+            transform: perspective(500px) rotateX(10deg) rotateY(5deg);
+        }
+        .floor-plan-2 {
+            transform: perspective(500px) rotateX(10deg) rotateY(-5deg);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+    <div class="metallic p-8 rounded-lg w-full max-w-2xl">
+        <!-- Floor 3 Section -->
+        <div class="mb-12">
+            <div class="text-9xl font-bold text-white mb-4">3</div>
+            <div class="relative">
+                <div class="bg-white rounded-lg shadow-lg p-4 floor-plan-3" style="width: 90%; margin: 0 auto;">
+                    <div class="bg-gray-200 p-4 rounded">
+                        <div class="flex justify-between mb-2">
+                            <div class="text-xs">RUANG LEGAR</div>
+                            <div class="bg-red-500 text-white px-2 py-1 text-xs rounded">VIP 1</div>
+                        </div>
+                        <div class="flex justify-between mb-2">
+                            <div class="bg-red-500 text-white px-2 py-1 text-xs rounded">VIP 2</div>
+                            <div class="text-xs">RUANG LEGAR</div>
+                        </div>
+                        <div class="flex justify-center space-x-2">
+                            <div class="bg-amber-700 p-8 text-white text-center rounded">Damar Sari 1</div>
+                            <div class="bg-amber-600 p-8 text-white text-center rounded">Damar Sari 2</div>
+                            <div class="bg-amber-500 p-8 text-white text-center rounded">Damar Sari 3</div>
+                        </div>
+                        <div class="flex justify-center mt-2">
+                            <div class="bg-blue-500 p-4 text-white text-center rounded">
+                                <i class="fas fa-wheelchair"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 flex justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-amber-700 rounded"></div>
+                    <div class="text-white">DAMAR SARI 1</div>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-red-500 rounded"></div>
+                    <div class="text-white">BILIK VIP 1</div>
+                </div>
+            </div>
+            <div class="flex justify-between mt-2">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-amber-600 rounded"></div>
+                    <div class="text-white">DAMAR SARI 2</div>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-red-500 rounded"></div>
+                    <div class="text-white">BILIK VIP 2</div>
+                </div>
+            </div>
+            <div class="flex justify-between mt-2">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-amber-500 rounded"></div>
+                    <div class="text-white">DAMAR SARI 3</div>
+                </div>
+                <div></div>
+            </div>
+        </div>
+
+        <!-- Floor 2 Section -->
+        <div>
+            <div class="text-9xl font-bold text-white mb-4">2</div>
+            <div class="relative">
+                <div class="bg-white rounded-lg shadow-lg p-4 floor-plan-2" style="width: 90%; margin: 0 auto;">
+                    <div class="bg-gray-200 p-4 rounded">
+                        <div class="flex justify-center space-x-4 mb-2">
+                            <div class="bg-green-500 p-4 text-white text-center rounded">SURAU</div>
+                            <div class="bg-orange-500 p-8 text-white text-center rounded">KAFETERIA</div>
+                        </div>
+                        <div class="flex justify-center mt-2">
+                            <div class="bg-blue-500 p-4 text-white text-center rounded">
+                                <i class="fas fa-wheelchair"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 flex justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-green-500 rounded"></div>
+                    <div class="text-white">SURAU</div>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-orange-500 rounded"></div>
+                    <div class="text-white">KAFETERIA</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
