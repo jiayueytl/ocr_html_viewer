@@ -14,7 +14,7 @@ def load_data(json_path):
 # Sidebar Configuration
 st.sidebar.title("🛠️ Audit Settings")
 json_file = st.sidebar.text_input("Path to Processed JSON", "processed_results.json")
-img_parent_dir = st.sidebar.text_input("Parent Image Folder", r".\assets\LiveCaptured-External")
+img_parent_dir = st.sidebar.text_input("Parent Image Folder", r"images")
 
 if os.path.exists(json_file):
     data = load_data(json_file)

@@ -15,7 +15,7 @@
         "source_batch": "CS-B2",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1Eg5KlsUlcwmiywBItl5Ay9udQWR6VUCE_afiynasran.html"
+        "html_page": "html_results/IMG_1Eg5KlsUlcwmiywBItl5Ay9udQWR6VUCE_afiynasran.html"
     },
     {
         "assignee": "muhamadashraf",
@@ -33,7 +33,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1gzhTvwtwdRenlpcyM3U6ll1UMs_xogek_ashrafzul13.html"
+        "html_page": "html_results/IMG_1gzhTvwtwdRenlpcyM3U6ll1UMs_xogek_ashrafzul13.html"
     },
     {
         "assignee": "liyana",
@@ -51,7 +51,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1kqSTYfxFw8BAA7JjApbi-p8HXmHhTGgQ_snliyana00.html"
+        "html_page": "html_results/IMG_1kqSTYfxFw8BAA7JjApbi-p8HXmHhTGgQ_snliyana00.html"
     },
     {
         "assignee": "liyana",
@@ -69,7 +69,7 @@
         "source_batch": "CS-B1",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1IyDq-ipXTR9XXH3tAkIL6SvTiSrBhwIR_snliyana00.html"
+        "html_page": "html_results/IMG_1IyDq-ipXTR9XXH3tAkIL6SvTiSrBhwIR_snliyana00.html"
     },
     {
         "assignee": "nuradriana",
@@ -87,7 +87,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1SxSiTtdKIBMNL6K24hmGD7AzK47Mrq7i_batrisyiadriana98.html"
+        "html_page": "html_results/IMG_1SxSiTtdKIBMNL6K24hmGD7AzK47Mrq7i_batrisyiadriana98.html"
     },
     {
         "assignee": "nikmuhammad",
@@ -105,7 +105,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1d4qOVpFUO3lq9trV81HPxXczaUNOyTyj_nmakmalnr.html"
+        "html_page": "html_results/IMG_1d4qOVpFUO3lq9trV81HPxXczaUNOyTyj_nmakmalnr.html"
     },
     {
         "assignee": "aqilzafran",
@@ -123,7 +123,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1X4z6Z5jPxhBcg7Ar7mfvm-p3yML1s08g_maqilzafran.html"
+        "html_page": "html_results/IMG_1X4z6Z5jPxhBcg7Ar7mfvm-p3yML1s08g_maqilzafran.html"
     },
     {
         "assignee": "aqilzafran",
@@ -141,7 +141,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1siNV4xLBNWPhiSmBHMSiYEPssU5y71SM_maqilzafran.html"
+        "html_page": "html_results/IMG_1siNV4xLBNWPhiSmBHMSiYEPssU5y71SM_maqilzafran.html"
     },
     {
         "assignee": "muhamadashraf",
@@ -159,7 +159,7 @@
         "source_batch": "CS-B1",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1-aujZSzEgMluSPwq073CesH_HlsurHdm_ashrafzul13.html"
+        "html_page": "html_results/IMG_1-aujZSzEgMluSPwq073CesH_HlsurHdm_ashrafzul13.html"
     },
     {
         "assignee": "norhamieza",
@@ -177,7 +177,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1anecABIY0EXd8lwWjCZXkqrIr4gJ2p2B_hamiezahamid95.html"
+        "html_page": "html_results/IMG_1anecABIY0EXd8lwWjCZXkqrIr4gJ2p2B_hamiezahamid95.html"
     },
     {
         "assignee": "nuradriana",
@@ -195,7 +195,7 @@
         "source_batch": "CS-B1",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_19eh7b5vmYWpI6u1Ya_bzz5tJ32FOZyU8_batrisyiadriana98.html"
+        "html_page": "html_results/IMG_19eh7b5vmYWpI6u1Ya_bzz5tJ32FOZyU8_batrisyiadriana98.html"
     },
     {
         "assignee": "liyana",
@@ -213,7 +213,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1IMfFoYXBHcX9XPY0OPKu49kGde5uCggr_snliyana00.html"
+        "html_page": "html_results/IMG_1IMfFoYXBHcX9XPY0OPKu49kGde5uCggr_snliyana00.html"
     },
     {
         "assignee": "liyana",
@@ -231,7 +231,7 @@
         "source_batch": "CS-B1",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1kwGBNF52rO9jmcWRk9QvVeTjEO9Gskca_snliyana00.html"
+        "html_page": "html_results/IMG_1kwGBNF52rO9jmcWRk9QvVeTjEO9Gskca_snliyana00.html"
     },
     {
         "assignee": "nurafiqah",
@@ -249,7 +249,7 @@
         "source_batch": "CS-B2",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1DUg7ckIF6jAQNofiS83DopwEW5F-zsmF_afiynasran.html"
+        "html_page": "html_results/IMG_1DUg7ckIF6jAQNofiS83DopwEW5F-zsmF_afiynasran.html"
     },
     {
         "assignee": "niknorsyarmimi",
@@ -267,7 +267,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1RUtaA0jw4-_9J-j51pwYSguHUsg5neP8_niknorsyarmimi.html"
+        "html_page": "html_results/IMG_1RUtaA0jw4-_9J-j51pwYSguHUsg5neP8_niknorsyarmimi.html"
     },
     {
         "assignee": "aulahidayati",
@@ -285,7 +285,7 @@
         "source_batch": "CS-B1",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1VzRmQCHnE8Y4OOZFVkQbdZEFGVniRr7S_aulahalim98.html"
+        "html_page": "html_results/IMG_1VzRmQCHnE8Y4OOZFVkQbdZEFGVniRr7S_aulahalim98.html"
     },
     {
         "assignee": "niknorsyarmimi",
@@ -303,7 +303,7 @@
         "source_batch": "CS-B1",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1efzCeUPA5NTp2JU8d6Gft7sdaNaJtdng_niknorsyarmimi.html"
+        "html_page": "html_results/IMG_1efzCeUPA5NTp2JU8d6Gft7sdaNaJtdng_niknorsyarmimi.html"
     },
     {
         "assignee": "liyana",
@@ -321,7 +321,7 @@
         "source_batch": "CS-B2",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1HW31YeEoI4Nj2bIR-OQvFjwCT5du3jzg_snliyana00.html"
+        "html_page": "html_results/IMG_1HW31YeEoI4Nj2bIR-OQvFjwCT5du3jzg_snliyana00.html"
     },
     {
         "assignee": "nurafiqah",
@@ -339,7 +339,7 @@
         "source_batch": "CS-B1",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1aqMk9QTqcRyV75Umy1TSKMXzhLND4HWz_afiynasran.html"
+        "html_page": "html_results/IMG_1aqMk9QTqcRyV75Umy1TSKMXzhLND4HWz_afiynasran.html"
     },
     {
         "assignee": "liyana",
@@ -357,7 +357,7 @@
         "source_batch": "CS-B2",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1plL8Ge2bnAXlqBQMfZUCLfznLMC1v5lc_snliyana00.html"
+        "html_page": "html_results/IMG_1plL8Ge2bnAXlqBQMfZUCLfznLMC1v5lc_snliyana00.html"
     },
     {
         "assignee": "leejieyeng",
@@ -375,7 +375,7 @@
         "source_batch": "CS-B2",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1ftHjSOSGcEPAMdWgCz8yxYEvg8KVA6IZ_jieyenglee.html"
+        "html_page": "html_results/IMG_1ftHjSOSGcEPAMdWgCz8yxYEvg8KVA6IZ_jieyenglee.html"
     },
     {
         "assignee": "liyana",
@@ -393,7 +393,7 @@
         "source_batch": "CS-B2",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1NxnSCE4ltFqSJEzLNz-ubD1uM4uQ3MKE_snliyana00.html"
+        "html_page": "html_results/IMG_1NxnSCE4ltFqSJEzLNz-ubD1uM4uQ3MKE_snliyana00.html"
     },
     {
         "assignee": "liyana",
@@ -411,7 +411,7 @@
         "source_batch": "CS-B2",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1mawTqyxwNCSiNlhLdNN98E_aEmn4eNvj_snliyana00.html"
+        "html_page": "html_results/IMG_1mawTqyxwNCSiNlhLdNN98E_aEmn4eNvj_snliyana00.html"
     },
     {
         "assignee": "liyana",
@@ -429,7 +429,7 @@
         "source_batch": "CS-B2",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1CQrHw8MRuUpKt1yIHuHzehVK0WHdVIuT_snliyana00.html"
+        "html_page": "html_results/IMG_1CQrHw8MRuUpKt1yIHuHzehVK0WHdVIuT_snliyana00.html"
     },
     {
         "assignee": "muhamadashraf",
@@ -447,7 +447,7 @@
         "source_batch": "CS-B2",
         "status": "annotation_complete",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_1hXEzUP4DubPuKxx3GMiHBpPC23ujVQJ4_ashrafzul13.html"
+        "html_page": "html_results/IMG_1hXEzUP4DubPuKxx3GMiHBpPC23ujVQJ4_ashrafzul13.html"
     },
     {
         "assignee": "liyana",
@@ -465,6 +465,6 @@
         "source_batch": "CS-B2",
         "status": "qa_approve",
         "valid_format": "ValidFormat",
-        "html_page": "./streamlit/html_results\\IMG_161iPt3UhLU2Km62lEx73JJVLsJPcaq1U_snliyana00.html"
+        "html_page": "html_results/IMG_161iPt3UhLU2Km62lEx73JJVLsJPcaq1U_snliyana00.html"
     }
 ]
